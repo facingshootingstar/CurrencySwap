@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>CurrencySwap — Real-Time Currency Converter</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app">
+    <h1 class="title">💱 Currency<span class="accent">Swap</span></h1>
+    <div class="converter">
+        <div class="field">
+            <label>From</label>
+            <select id="from" class="select" onchange="convert()"></select>
+            <input type="number" id="amount" class="amount" value="1" oninput="convert()">
+        </div>
+        <button class="swap-btn" onclick="swap()">⇄</button>
+        <div class="field">
+            <label>To</label>
+            <select id="to" class="select" onchange="convert()"></select>
+            <div class="result" id="result">—</div>
+        </div>
+    </div>
+    <div class="rate-info" id="rate-info"></div>
+    <div class="popular">
+        <h3>Popular Conversions</h3>
+        <div class="pop-grid" id="pop-grid"></div>
+    </div>
+</div>
+<script src="app.js"></script>
+</body></html>
